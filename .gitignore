@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+# Never commit clinic data or outputs
+call_schedule_*
+Call_schedule_*.xlsx
+doctor_calendars/
