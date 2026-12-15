@@ -192,7 +192,7 @@ takes the whole weekend off the schedule.
 
 **Requests file**: columns *Doctor*, *Start Date*, *End Date*. Names must match the doctors file exactly.
 
-**How call is shared out**
+**How call is assigned:**
 - Call types: Mon-Thu, Friday, and weekend (Saturday + Sunday together).
 - Each doctor gets a share of each type in proportion to FTE.
 - No call on a day off, on a requested day, or within the minimum spacing of another call.
